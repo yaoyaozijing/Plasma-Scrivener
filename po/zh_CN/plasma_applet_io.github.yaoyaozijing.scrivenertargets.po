@@ -1,0 +1,298 @@
+# Translations for the Scrivener Targets widget (MIT).
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-scrivener 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 05:44+0900\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: package/contents/config/config.qml:5
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr "常规"
+
+#: package/contents/ui/ConfigGeneral.qml:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a Scrivener Project (.scriv Folder)"
+msgstr "选择 Scrivener 项目（.scriv 文件夹）"
+
+#: package/contents/ui/ConfigGeneral.qml:44
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Scrivener Settings File"
+msgstr "选择 Scrivener 设置文件"
+
+#: package/contents/ui/ConfigGeneral.qml:45
+#, kde-format
+msgid "Config files (*.conf *.ini)"
+msgstr "配置文件 (*.conf *.ini)"
+
+#: package/contents/ui/ConfigGeneral.qml:45
+#, kde-format
+msgid "All files (*)"
+msgstr "所有文件 (*)"
+
+#: package/contents/ui/ConfigGeneral.qml:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr "选择 Wine 前缀"
+
+#: package/contents/ui/ConfigGeneral.qml:57
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Project:"
+msgstr "项目："
+
+#: package/contents/ui/ConfigGeneral.qml:63
+#, kde-format
+msgid "Path of a .scriv folder"
+msgstr ".scriv 文件夹的路径"
+
+#: package/contents/ui/ConfigGeneral.qml:69
+#: package/contents/ui/ConfigGeneral.qml:105
+#: package/contents/ui/ConfigGeneral.qml:122
+#, kde-format
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr "浏览…"
+
+#: package/contents/ui/ConfigGeneral.qml:78
+#, kde-format
+msgid "The selected folder is not a Scrivener project."
+msgstr "所选文件夹不是 Scrivener 项目。"
+
+#: package/contents/ui/ConfigGeneral.qml:83
+#, kde-format
+msgctxt "@title:group"
+msgid "Favorite and Recent Projects"
+msgstr "收藏与最近项目"
+
+#: package/contents/ui/ConfigGeneral.qml:87
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr "项目读取自："
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Same as Scrivener search in KRunner"
+msgstr "与 KRunner 的 Scrivener 搜索相同"
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr "Scrivener 设置文件"
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr "Wine 注册表"
+
+#: package/contents/ui/ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener settings file:"
+msgstr "Scrivener 设置文件："
+
+#: package/contents/ui/ConfigGeneral.qml:111
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr "Wine 前缀："
+
+#: package/contents/ui/ConfigGeneral.qml:129
+#, kde-format
+msgid "No projects found there."
+msgstr "没有找到项目。"
+
+#: package/contents/ui/ConfigGeneral.qml:187
+#, kde-format
+msgctxt "@title:group"
+msgid "Panel"
+msgstr "面板"
+
+#: package/contents/ui/ConfigGeneral.qml:192
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Length of the bars:"
+msgstr "进度条长度："
+
+#: package/contents/ui/FullRepresentation.qml:29
+#, kde-format
+msgid "Deadline: %1 (passed)"
+msgstr "截止日期：%1（已过）"
+
+#: package/contents/ui/FullRepresentation.qml:31
+#, kde-format
+msgid "Deadline: %1 (today)"
+msgstr "截止日期：%1（今天）"
+
+#: package/contents/ui/FullRepresentation.qml:32
+#, kde-format
+msgid "Deadline: %2 (%1 day left)"
+msgid_plural "Deadline: %2 (%1 days left)"
+msgstr[0] "截止日期：%2（还剩 %1 天）"
+
+#: package/contents/ui/FullRepresentation.qml:58
+#: package/contents/ui/FullRepresentation.qml:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Project…"
+msgstr "选择项目…"
+
+#: package/contents/ui/FullRepresentation.qml:97
+#, kde-format
+msgctxt "@title the session target"
+msgid "Session"
+msgstr "单次目标"
+
+#: package/contents/ui/FullRepresentation.qml:121
+#, kde-format
+msgctxt "@title"
+msgid "Writing History"
+msgstr "写作历史"
+
+#: package/contents/ui/FullRepresentation.qml:132
+#, kde-format
+msgid "No writing history yet"
+msgstr "还没有写作历史"
+
+#: package/contents/ui/FullRepresentation.qml:171
+#, kde-format
+msgid "Days written"
+msgstr "写作天数"
+
+#: package/contents/ui/FullRepresentation.qml:172
+#, kde-format
+msgid "Total"
+msgstr "合计"
+
+#: package/contents/ui/FullRepresentation.qml:173
+#, kde-format
+msgid "Average on days written"
+msgstr "写作日平均"
+
+#: package/contents/ui/FullRepresentation.qml:174
+#, kde-format
+msgid "Best day (%1)"
+msgstr "最多的一天（%1）"
+
+#: package/contents/ui/FullRepresentation.qml:174
+#, kde-format
+msgid "Best day"
+msgstr "最多的一天"
+
+#: package/contents/ui/HistoryChart.qml:63
+#, kde-format
+msgid "Draft: %1"
+msgstr "草稿：%1"
+
+#: package/contents/ui/HistoryChart.qml:64
+#, kde-format
+msgid "Other documents: %1"
+msgstr "其他文稿：%1"
+
+#: package/contents/ui/TargetSection.qml:35
+#, kde-format
+msgctxt "progress"
+msgid "%1%"
+msgstr "%1%"
+
+#: package/contents/ui/TargetSection.qml:58
+#, kde-format
+msgid "Target reached"
+msgstr "已达成目标"
+
+#: package/contents/ui/TargetSection.qml:59
+#, kde-format
+msgctxt "%1 is e.g. '120 words'"
+msgid "%1 to go"
+msgstr "还差 %1"
+
+#: package/contents/ui/main.qml:23
+#, kde-format
+msgctxt "%2 is the formatted number"
+msgid "%2 word"
+msgid_plural "%2 words"
+msgstr[0] "%2 字"
+
+#: package/contents/ui/main.qml:24
+#, kde-format
+msgctxt "%2 is the formatted number"
+msgid "%2 character"
+msgid_plural "%2 characters"
+msgstr[0] "%2 字符"
+
+#: package/contents/ui/main.qml:32
+#, kde-format
+msgctxt "written / target"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: package/contents/ui/main.qml:36
+#, kde-format
+msgctxt "written / target (percent)"
+msgid "%1 / %2 (%3%)"
+msgstr "%1 / %2（%3%）"
+
+#: package/contents/ui/main.qml:37
+#, kde-format
+msgctxt "%1 is e.g. '120 words'"
+msgid "%1, no target set"
+msgstr "%1，未设目标"
+
+#: package/contents/ui/main.qml:40
+#, kde-format
+msgctxt "@label the Draft folder"
+msgid "Draft"
+msgstr "草稿"
+
+#: package/contents/ui/main.qml:45
+#, kde-format
+msgid "No project selected"
+msgstr "未选择项目"
+
+#: package/contents/ui/main.qml:47
+#, kde-format
+msgid "Reading the project…"
+msgstr "正在读取项目…"
+
+#: package/contents/ui/main.qml:49
+#, kde-format
+msgid "The project was not found"
+msgstr "找不到项目"
+
+#: package/contents/ui/main.qml:51
+#, kde-format
+msgid "The project could not be read"
+msgstr "无法读取项目"
+
+#: package/contents/ui/main.qml:67
+#, kde-format
+msgid "Session: %1"
+msgstr "单次：%1"
+
+#: package/contents/ui/main.qml:68
+#, kde-format
+msgctxt "%1 is the title of the draft folder"
+msgid "%1: %2"
+msgstr "%1：%2"
+
+#: package/contents/ui/main.qml:86
+#, kde-format
+msgctxt "@action"
+msgid "Refresh"
+msgstr "刷新"

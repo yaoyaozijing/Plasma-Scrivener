@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="projectPath" type="String">
+            <label>The .scriv folder shown.</label>
+            <default></default>
+        </entry>
+        <entry name="source" type="Int">
+            <label>Where projects are listed from: 0 as the KRunner plugin, 1 Scrivener.conf, 2 a Wine registry.</label>
+            <default>0</default>
+            <min>0</min>
+            <max>2</max>
+        </entry>
+        <entry name="settingsFile" type="String">
+            <label>Scrivener.conf; empty for the default location.</label>
+            <default></default>
+        </entry>
+        <entry name="winePrefix" type="String">
+            <label>Wine prefix; empty for ~/.wine.</label>
+            <default></default>
+        </entry>
+        <entry name="barLength" type="Int">
+            <label>Length of the bars in a horizontal panel, in grid units.</label>
+            <default>6</default>
+            <min>2</min>
+            <max>40</max>
+        </entry>
+    </group>
+</kcfg>

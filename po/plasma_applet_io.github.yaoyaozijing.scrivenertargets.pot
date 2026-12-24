@@ -1,0 +1,306 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the plasma-scrivener package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-scrivener 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 05:44+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: package/contents/config/config.qml:5
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a Scrivener Project (.scriv Folder)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:44
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Scrivener Settings File"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:45
+#, kde-format
+msgid "Config files (*.conf *.ini)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:45
+#, kde-format
+msgid "All files (*)"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:57
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Project:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:63
+#, kde-format
+msgid "Path of a .scriv folder"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:69
+#: package/contents/ui/ConfigGeneral.qml:105
+#: package/contents/ui/ConfigGeneral.qml:122
+#, kde-format
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:78
+#, kde-format
+msgid "The selected folder is not a Scrivener project."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:83
+#, kde-format
+msgctxt "@title:group"
+msgid "Favorite and Recent Projects"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:87
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Same as Scrivener search in KRunner"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:88
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener settings file:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:111
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:129
+#, kde-format
+msgid "No projects found there."
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:187
+#, kde-format
+msgctxt "@title:group"
+msgid "Panel"
+msgstr ""
+
+#: package/contents/ui/ConfigGeneral.qml:192
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Length of the bars:"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:29
+#, kde-format
+msgid "Deadline: %1 (passed)"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:31
+#, kde-format
+msgid "Deadline: %1 (today)"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:32
+#, kde-format
+msgid "Deadline: %2 (%1 day left)"
+msgid_plural "Deadline: %2 (%1 days left)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/FullRepresentation.qml:58
+#: package/contents/ui/FullRepresentation.qml:83
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose Project…"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:97
+#, kde-format
+msgctxt "@title the session target"
+msgid "Session"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:121
+#, kde-format
+msgctxt "@title"
+msgid "Writing History"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:132
+#, kde-format
+msgid "No writing history yet"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:171
+#, kde-format
+msgid "Days written"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:172
+#, kde-format
+msgid "Total"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:173
+#, kde-format
+msgid "Average on days written"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:174
+#, kde-format
+msgid "Best day (%1)"
+msgstr ""
+
+#: package/contents/ui/FullRepresentation.qml:174
+#, kde-format
+msgid "Best day"
+msgstr ""
+
+#: package/contents/ui/HistoryChart.qml:63
+#, kde-format
+msgid "Draft: %1"
+msgstr ""
+
+#: package/contents/ui/HistoryChart.qml:64
+#, kde-format
+msgid "Other documents: %1"
+msgstr ""
+
+#: package/contents/ui/TargetSection.qml:35
+#, kde-format
+msgctxt "progress"
+msgid "%1%"
+msgstr ""
+
+#: package/contents/ui/TargetSection.qml:58
+#, kde-format
+msgid "Target reached"
+msgstr ""
+
+#: package/contents/ui/TargetSection.qml:59
+#, kde-format
+msgctxt "%1 is e.g. '120 words'"
+msgid "%1 to go"
+msgstr ""
+
+#: package/contents/ui/main.qml:23
+#, kde-format
+msgctxt "%2 is the formatted number"
+msgid "%2 word"
+msgid_plural "%2 words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/main.qml:24
+#, kde-format
+msgctxt "%2 is the formatted number"
+msgid "%2 character"
+msgid_plural "%2 characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/main.qml:32
+#, kde-format
+msgctxt "written / target"
+msgid "%1 / %2"
+msgstr ""
+
+#: package/contents/ui/main.qml:36
+#, kde-format
+msgctxt "written / target (percent)"
+msgid "%1 / %2 (%3%)"
+msgstr ""
+
+#: package/contents/ui/main.qml:37
+#, kde-format
+msgctxt "%1 is e.g. '120 words'"
+msgid "%1, no target set"
+msgstr ""
+
+#: package/contents/ui/main.qml:40
+#, kde-format
+msgctxt "@label the Draft folder"
+msgid "Draft"
+msgstr ""
+
+#: package/contents/ui/main.qml:45
+#, kde-format
+msgid "No project selected"
+msgstr ""
+
+#: package/contents/ui/main.qml:47
+#, kde-format
+msgid "Reading the project…"
+msgstr ""
+
+#: package/contents/ui/main.qml:49
+#, kde-format
+msgid "The project was not found"
+msgstr ""
+
+#: package/contents/ui/main.qml:51
+#, kde-format
+msgid "The project could not be read"
+msgstr ""
+
+#: package/contents/ui/main.qml:67
+#, kde-format
+msgid "Session: %1"
+msgstr ""
+
+#: package/contents/ui/main.qml:68
+#, kde-format
+msgctxt "%1 is the title of the draft folder"
+msgid "%1: %2"
+msgstr ""
+
+#: package/contents/ui/main.qml:86
+#, kde-format
+msgctxt "@action"
+msgid "Refresh"
+msgstr ""

@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "yaoyaozijing"
+            }
+        ],
+        "Category": "Productivity",
+        "Description": "Session and draft targets and the writing history of a Scrivener project",
+        "Description[ja]": "Scrivener プロジェクトのセッション目標、原稿目標、執筆履歴",
+        "Description[zh_CN]": "Scrivener 项目的单次目标、草稿目标和写作历史",
+        "Icon": "view-task",
+        "Id": "io.github.yaoyaozijing.scrivenertargets",
+        "License": "MIT",
+        "Name": "Scrivener Targets",
+        "Name[ja]": "Scrivener の目標",
+        "Name[zh_CN]": "Scrivener 写作目标",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
